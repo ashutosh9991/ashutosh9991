@@ -1,0 +1,4 @@
+domain_path: E:\youtube\vitis\gpio\platform\export\platform\sw\standalone_microblaze_riscv_0
+app_src_dir: E:\Xilinx\Vitis\2024.2\data\embeddedsw\lib\sw_apps\empty_application
+template: empty_application
+lang: c

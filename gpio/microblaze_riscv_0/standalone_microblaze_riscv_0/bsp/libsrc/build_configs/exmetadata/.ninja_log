@@ -1,0 +1,5 @@
+# ninja log v5
+1	388	0	CMakeFiles/gpio_example	93085f11291af11c
+1	388	0	xgpio_exlist.yaml	93085f11291af11c
+1	388	0	E:/youtube/vitis/gpio/gpio/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/exmetadata/CMakeFiles/gpio_example	93085f11291af11c
+1	388	0	E:/youtube/vitis/gpio/gpio/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/exmetadata/xgpio_exlist.yaml	93085f11291af11c

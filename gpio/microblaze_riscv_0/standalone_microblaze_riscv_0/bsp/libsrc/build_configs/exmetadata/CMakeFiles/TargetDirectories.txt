@@ -1,0 +1,3 @@
+E:/youtube/vitis/gpio/gpio/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/exmetadata/CMakeFiles/gpio_example.dir
+E:/youtube/vitis/gpio/gpio/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/exmetadata/CMakeFiles/edit_cache.dir
+E:/youtube/vitis/gpio/gpio/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/exmetadata/CMakeFiles/rebuild_cache.dir
